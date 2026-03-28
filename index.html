@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanguard Grid | Secure Entry</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #0A192F; color: #F8F9FA; font-family: 'Inter', sans-serif; }
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .btn-silver { background: #708090; color: white; transition: 0.3s; }
+        .btn-silver:hover { background: #4A5568; transform: translateY(-2px); }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-6">
+
+    <div class="max-w-md w-full glass p-10 shadow-2xl">
+        <div class="text-center mb-10">
+            <h1 class="text-3xl font-bold tracking-tighter uppercase italic">Vanguard Grid</h1>
+            <p class="text-xs text-slate-400 mt-2 tracking-[0.2em]">PERFORMANCE & PROTECTION ENGINE</p>
+        </div>
+
+        <div class="space-y-6">
+            <div>
+                <label class="text-[10px] uppercase tracking-widest text-slate-400 block mb-3">Select Your Authority Level</label>
+                <div class="grid grid-cols-3 gap-2">
+                    <button class="border border-white/20 p-2 text-[10px] hover:bg-white/10 transition">CUSTOMER</button>
+                    <button class="border border-white/20 p-2 text-[10px] hover:bg-white/10 transition">MERCHANT</button>
+                    <button class="border border-white/20 p-2 text-[10px] hover:bg-white/10 transition">PARTNER</button>
+                </div>
+            </div>
+
+            <div class="space-y-4">
+                <input type="email" placeholder="Institutional Email" class="w-full bg-transparent border-b border-white/20 p-3 text-sm outline-none focus:border-white transition">
+                <input type="password" placeholder="Access Key" class="w-full bg-transparent border-b border-white/20 p-3 text-sm outline-none focus:border-white transition">
+            </div>
+
+            <button class="w-full btn-silver py-4 text-xs font-bold tracking-[0.3em] uppercase">Enter the Grid</button>
+        </div>
+
+        <div class="mt-12 pt-6 border-t border-white/10 text-center">
+            <p class="text-[9px] text-slate-500 leading-relaxed uppercase tracking-widest">
+                "Only platform purchases are protected and verified."<br>
+                All transactions are monitored for governance compliance.
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>
